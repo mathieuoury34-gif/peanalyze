@@ -580,6 +580,66 @@
 ],
 "title": "Amundi EURO STOXX 50 Daily (2x) Leveraged UCITS ETF Acc"
 },
+"FR0010591362": {
+"countries": [
+{
+"label": "France",
+"weight": 0.9868
+},
+{
+"label": "Pays-Bas",
+"weight": 0.0132
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Industrie",
+"weight": 0.2937
+},
+{
+"label": "Finance",
+"weight": 0.1341
+},
+{
+"label": "Consommation discrétionnaire",
+"weight": 0.1084
+},
+{
+"label": "Énergie",
+"weight": 0.0982
+},
+{
+"label": "Consommation de base",
+"weight": 0.0935
+},
+{
+"label": "Santé",
+"weight": 0.0877
+},
+{
+"label": "Matériaux",
+"weight": 0.0772
+},
+{
+"label": "Services aux collectivités",
+"weight": 0.0365
+},
+{
+"label": "Technologies de l’information",
+"weight": 0.0361
+},
+{
+"label": "Services de communication",
+"weight": 0.0288
+},
+{
+"label": "Immobilier",
+"weight": 0.006
+}
+],
+"title": "Amundi CAC 40 Daily (-1x) Inverse UCITS ETF Acc"
+},
 "FR0010592014": {
 "countries": [
 {
@@ -2496,6 +2556,22 @@
 ],
 "title": "Amundi FTSE MIB UCITS ETF Acc"
 },
+"FR001400KE06": {
+"countries": [
+{
+"label": "États-Unis",
+"weight": 1.0
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Consommation de base",
+"weight": 1.0
+}
+],
+"title": "AMUNDI PEA S&P US Consumer Staples Screened UCITS ETF - Acc"
+},
 "FR001400KH45": {
 "countries": [
 {
@@ -3028,90 +3104,102 @@
 "countries": [
 {
 "label": "Allemagne",
-"weight": 0.3192
+"weight": 0.3037
 },
 {
 "label": "France",
-"weight": 0.2218
+"weight": 0.2274
 },
 {
 "label": "Pays-Bas",
-"weight": 0.1912
+"weight": 0.1504
 },
 {
 "label": "Italie",
-"weight": 0.0809
+"weight": 0.12
 },
 {
 "label": "Espagne",
-"weight": 0.0611
+"weight": 0.065
 },
 {
 "label": "Finlande",
-"weight": 0.0535
+"weight": 0.0466
 },
 {
 "label": "Belgique",
-"weight": 0.0294
+"weight": 0.03
 },
 {
 "label": "Irlande",
-"weight": 0.0251
+"weight": 0.0275
+},
+{
+"label": "Luxembourg",
+"weight": 0.0096
 },
 {
 "label": "Autriche",
-"weight": 0.0074
+"weight": 0.0075
 },
 {
-"label": "Singapour",
-"weight": 0.0068
+"label": "Chine",
+"weight": 0.0058
 },
 {
 "label": "Portugal",
-"weight": 0.0032
+"weight": 0.0042
+},
+{
+"label": "Autres",
+"weight": 0.0024
 }
 ],
-"date": "2026-11-06",
+"date": "2026-12-01",
 "sectors": [
 {
 "label": "Finance",
-"weight": 0.2659
-},
-{
-"label": "Technologies de l’information",
-"weight": 0.1654
+"weight": 0.2482
 },
 {
 "label": "Industrie",
-"weight": 0.1621
+"weight": 0.1798
 },
 {
-"label": "Consommation de base",
-"weight": 0.1046
-},
-{
-"label": "Santé",
-"weight": 0.0885
-},
-{
-"label": "Matériaux",
-"weight": 0.0819
+"label": "Technologies de l’information",
+"weight": 0.1162
 },
 {
 "label": "Consommation discrétionnaire",
-"weight": 0.0699
+"weight": 0.1144
+},
+{
+"label": "Consommation de base",
+"weight": 0.1121
+},
+{
+"label": "Santé",
+"weight": 0.0935
+},
+{
+"label": "Matériaux",
+"weight": 0.063
 },
 {
 "label": "Services de communication",
-"weight": 0.0361
+"weight": 0.0449
 },
 {
 "label": "Services aux collectivités",
-"weight": 0.0201
+"weight": 0.0223
 },
 {
 "label": "Immobilier",
-"weight": 0.0053
+"weight": 0.001
+},
+{
+"label": "Autres",
+"weight": 0.0045
 }
 ],
 "title": "Xtrackers · positions du fonds"
@@ -3120,47 +3208,47 @@
 "countries": [
 {
 "label": "Allemagne",
-"weight": 0.2958
+"weight": 0.2886
 },
 {
 "label": "France",
-"weight": 0.2692
+"weight": 0.2689
 },
 {
 "label": "Pays-Bas",
-"weight": 0.2138
+"weight": 0.2242
 },
 {
 "label": "Espagne",
-"weight": 0.0437
+"weight": 0.0432
 },
 {
 "label": "Italie",
-"weight": 0.0424
+"weight": 0.0426
 },
 {
 "label": "Belgique",
-"weight": 0.0341
+"weight": 0.0344
 },
 {
 "label": "Irlande",
-"weight": 0.0316
+"weight": 0.0318
 },
 {
 "label": "Finlande",
-"weight": 0.0269
+"weight": 0.0259
 },
 {
 "label": "Chine",
-"weight": 0.0148
+"weight": 0.0122
 },
 {
 "label": "Royaume-Uni",
-"weight": 0.0068
+"weight": 0.007
 },
 {
 "label": "Portugal",
-"weight": 0.0066
+"weight": 0.0068
 },
 {
 "label": "Suisse",
@@ -3168,58 +3256,62 @@
 },
 {
 "label": "Autriche",
-"weight": 0.0039
+"weight": 0.0038
 },
 {
 "label": "Luxembourg",
-"weight": 0.0032
+"weight": 0.0031
 },
 {
 "label": "Autres",
-"weight": 0.001
+"weight": 0.0017
 }
 ],
-"date": "2026-11-06",
+"date": "2026-12-01",
 "sectors": [
 {
 "label": "Finance",
-"weight": 0.2784
+"weight": 0.2826
 },
 {
 "label": "Industrie",
-"weight": 0.2006
+"weight": 0.2027
 },
 {
 "label": "Technologies de l’information",
-"weight": 0.1877
-},
-{
-"label": "Santé",
-"weight": 0.0778
-},
-{
-"label": "Consommation discrétionnaire",
-"weight": 0.0749
+"weight": 0.182
 },
 {
 "label": "Consommation de base",
-"weight": 0.0746
+"weight": 0.0789
+},
+{
+"label": "Santé",
+"weight": 0.0786
+},
+{
+"label": "Consommation discrétionnaire",
+"weight": 0.0705
 },
 {
 "label": "Matériaux",
-"weight": 0.059
+"weight": 0.0601
 },
 {
 "label": "Services de communication",
-"weight": 0.025
+"weight": 0.0231
 },
 {
 "label": "Services aux collectivités",
-"weight": 0.0165
+"weight": 0.0166
 },
 {
 "label": "Immobilier",
-"weight": 0.005
+"weight": 0.0042
+},
+{
+"label": "Autres",
+"weight": 0.0008
 }
 ],
 "title": "Xtrackers · positions du fonds"
@@ -3332,102 +3424,98 @@
 "countries": [
 {
 "label": "France",
-"weight": 0.2685
+"weight": 0.2713
 },
 {
 "label": "Allemagne",
-"weight": 0.256
+"weight": 0.2524
 },
 {
 "label": "Pays-Bas",
-"weight": 0.1546
+"weight": 0.1517
 },
 {
 "label": "Espagne",
-"weight": 0.111
+"weight": 0.1104
 },
 {
 "label": "Italie",
-"weight": 0.0898
+"weight": 0.0914
 },
 {
 "label": "Finlande",
-"weight": 0.0326
+"weight": 0.0321
 },
 {
 "label": "Belgique",
-"weight": 0.0271
+"weight": 0.0268
 },
 {
 "label": "Irlande",
-"weight": 0.0181
+"weight": 0.0199
 },
 {
 "label": "Autriche",
-"weight": 0.0107
-},
-{
-"label": "Chine",
-"weight": 0.0069
+"weight": 0.0106
 },
 {
 "label": "Luxembourg",
-"weight": 0.0064
+"weight": 0.0065
+},
+{
+"label": "Chine",
+"weight": 0.0057
 },
 {
 "label": "Portugal",
-"weight": 0.0056
+"weight": 0.0057
 },
 {
 "label": "Royaume-Uni",
-"weight": 0.0041
+"weight": 0.0042
 },
 {
 "label": "Singapour",
-"weight": 0.0036
+"weight": 0.0039
 },
 {
 "label": "Suisse",
 "weight": 0.0028
 },
 {
-"label": "Corée du Sud",
-"weight": 0.0008
-},
-{
 "label": "Autres",
-"weight": 0.0013
+"weight": 0.0044
 }
 ],
-"date": "2026-11-06",
+"date": "2026-12-01",
 "sectors": [
 {
 "label": "Finance",
-"weight": 0.2645
+"weight": 0.2655
 },
 {
 "label": "Industrie",
-"weight": 0.187
+"weight": 0.1895
 },
 {
 "label": "Technologies de l’information",
-"weight": 0.1444
+"weight": 0.1355
 },
 {
 "label": "Consommation discrétionnaire",
-"weight": 0.08
+"weight": 0.0765
 },
 {
 "label": "Santé",
-"weight": 0.0671
+"weight": 0.0701
 },
 {
 "label": "Services aux collectivités",
-"weight": 0.0666
+"weight": 0.0676
 },
 {
 "label": "Consommation de base",
-"weight": 0.0484
+"weight": 0.0487
 },
 {
 "label": "Énergie",
@@ -3439,119 +3527,231 @@
 },
 {
 "label": "Matériaux",
-"weight": 0.0295
+"weight": 0.0296
 },
 {
 "label": "Immobilier",
-"weight": 0.0055
+"weight": 0.0048
 },
 {
 "label": "Autres",
-"weight": 0.0339
+"weight": 0.0392
 }
 ],
 "title": "Xtrackers · positions du fonds"
+},
+"LU0908500753": {
+"countries": [
+{
+"label": "Royaume-Uni",
+"weight": 0.2326
+},
+{
+"label": "France",
+"weight": 0.144
+},
+{
+"label": "Suisse",
+"weight": 0.1439
+},
+{
+"label": "Allemagne",
+"weight": 0.132
+},
+{
+"label": "Pays-Bas",
+"weight": 0.0791
+},
+{
+"label": "Espagne",
+"weight": 0.0567
+},
+{
+"label": "Italie",
+"weight": 0.054
+},
+{
+"label": "Suède",
+"weight": 0.0487
+},
+{
+"label": "Danemark",
+"weight": 0.0269
+},
+{
+"label": "Belgique",
+"weight": 0.0189
+},
+{
+"label": "Finlande",
+"weight": 0.0185
+},
+{
+"label": "Norvège",
+"weight": 0.0133
+},
+{
+"label": "Pologne",
+"weight": 0.0103
+},
+{
+"label": "Irlande",
+"weight": 0.007
+},
+{
+"label": "Autriche",
+"weight": 0.006
+},
+{
+"label": "Autres",
+"weight": 0.0081
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Finance",
+"weight": 0.2485
+},
+{
+"label": "Industrie",
+"weight": 0.1842
+},
+{
+"label": "Santé",
+"weight": 0.1311
+},
+{
+"label": "Technologies de l’information",
+"weight": 0.0885
+},
+{
+"label": "Consommation de base",
+"weight": 0.082
+},
+{
+"label": "Consommation discrétionnaire",
+"weight": 0.0632
+},
+{
+"label": "Énergie",
+"weight": 0.062
+},
+{
+"label": "Matériaux",
+"weight": 0.0547
+},
+{
+"label": "Services aux collectivités",
+"weight": 0.049
+},
+{
+"label": "Services de communication",
+"weight": 0.0268
+},
+{
+"label": "Immobilier",
+"weight": 0.01
+}
+],
+"title": "Amundi Core STOXX Europe 600 UCITS ETF Acc"
 },
 "LU1127514245": {
 "countries": [
 {
 "label": "France",
-"weight": 0.2685
+"weight": 0.2713
 },
 {
 "label": "Allemagne",
-"weight": 0.256
+"weight": 0.2524
 },
 {
 "label": "Pays-Bas",
-"weight": 0.1546
+"weight": 0.1517
 },
 {
 "label": "Espagne",
-"weight": 0.111
+"weight": 0.1104
 },
 {
 "label": "Italie",
-"weight": 0.0898
+"weight": 0.0914
 },
 {
 "label": "Finlande",
-"weight": 0.0326
+"weight": 0.0321
 },
 {
 "label": "Belgique",
-"weight": 0.0271
+"weight": 0.0268
 },
 {
 "label": "Irlande",
-"weight": 0.0181
+"weight": 0.0199
 },
 {
 "label": "Autriche",
-"weight": 0.0107
-},
-{
-"label": "Chine",
-"weight": 0.0069
+"weight": 0.0106
 },
 {
 "label": "Luxembourg",
-"weight": 0.0064
+"weight": 0.0065
+},
+{
+"label": "Chine",
+"weight": 0.0057
 },
 {
 "label": "Portugal",
-"weight": 0.0056
+"weight": 0.0057
 },
 {
 "label": "Royaume-Uni",
-"weight": 0.0041
+"weight": 0.0042
 },
 {
 "label": "Singapour",
-"weight": 0.0036
+"weight": 0.0039
 },
 {
 "label": "Suisse",
 "weight": 0.0028
 },
 {
-"label": "Corée du Sud",
-"weight": 0.0008
-},
-{
 "label": "Autres",
-"weight": 0.0013
+"weight": 0.0044
 }
 ],
-"date": "2026-11-06",
+"date": "2026-12-01",
 "sectors": [
 {
 "label": "Finance",
-"weight": 0.2645
+"weight": 0.2655
 },
 {
 "label": "Industrie",
-"weight": 0.187
+"weight": 0.1895
 },
 {
 "label": "Technologies de l’information",
-"weight": 0.1444
+"weight": 0.1355
 },
 {
 "label": "Consommation discrétionnaire",
-"weight": 0.08
+"weight": 0.0765
 },
 {
 "label": "Santé",
-"weight": 0.0671
+"weight": 0.0701
 },
 {
 "label": "Services aux collectivités",
-"weight": 0.0666
+"weight": 0.0676
 },
 {
 "label": "Consommation de base",
-"weight": 0.0484
+"weight": 0.0487
 },
 {
 "label": "Énergie",
@@ -3563,15 +3763,15 @@
 },
 {
 "label": "Matériaux",
-"weight": 0.0295
+"weight": 0.0296
 },
 {
 "label": "Immobilier",
-"weight": 0.0055
+"weight": 0.0048
 },
 {
 "label": "Autres",
-"weight": 0.0339
+"weight": 0.0392
 }
 ],
 "title": "Xtrackers · positions du fonds"
@@ -3580,102 +3780,98 @@
 "countries": [
 {
 "label": "France",
-"weight": 0.2685
+"weight": 0.2713
 },
 {
 "label": "Allemagne",
-"weight": 0.256
+"weight": 0.2524
 },
 {
 "label": "Pays-Bas",
-"weight": 0.1546
+"weight": 0.1517
 },
 {
 "label": "Espagne",
-"weight": 0.111
+"weight": 0.1104
 },
 {
 "label": "Italie",
-"weight": 0.0898
+"weight": 0.0914
 },
 {
 "label": "Finlande",
-"weight": 0.0326
+"weight": 0.0321
 },
 {
 "label": "Belgique",
-"weight": 0.0271
+"weight": 0.0268
 },
 {
 "label": "Irlande",
-"weight": 0.0181
+"weight": 0.0199
 },
 {
 "label": "Autriche",
-"weight": 0.0107
-},
-{
-"label": "Chine",
-"weight": 0.0069
+"weight": 0.0106
 },
 {
 "label": "Luxembourg",
-"weight": 0.0064
+"weight": 0.0065
+},
+{
+"label": "Chine",
+"weight": 0.0057
 },
 {
 "label": "Portugal",
-"weight": 0.0056
+"weight": 0.0057
 },
 {
 "label": "Royaume-Uni",
-"weight": 0.0041
+"weight": 0.0042
 },
 {
 "label": "Singapour",
-"weight": 0.0036
+"weight": 0.0039
 },
 {
 "label": "Suisse",
 "weight": 0.0028
 },
 {
-"label": "Corée du Sud",
-"weight": 0.0008
-},
-{
 "label": "Autres",
-"weight": 0.0013
+"weight": 0.0044
 }
 ],
-"date": "2026-11-06",
+"date": "2026-12-01",
 "sectors": [
 {
 "label": "Finance",
-"weight": 0.2645
+"weight": 0.2655
 },
 {
 "label": "Industrie",
-"weight": 0.187
+"weight": 0.1895
 },
 {
 "label": "Technologies de l’information",
-"weight": 0.1444
+"weight": 0.1355
 },
 {
 "label": "Consommation discrétionnaire",
-"weight": 0.08
+"weight": 0.0765
 },
 {
 "label": "Santé",
-"weight": 0.0671
+"weight": 0.0701
 },
 {
 "label": "Services aux collectivités",
-"weight": 0.0666
+"weight": 0.0676
 },
 {
 "label": "Consommation de base",
-"weight": 0.0484
+"weight": 0.0487
 },
 {
 "label": "Énergie",
@@ -3687,15 +3883,15 @@
 },
 {
 "label": "Matériaux",
-"weight": 0.0295
+"weight": 0.0296
 },
 {
 "label": "Immobilier",
-"weight": 0.0055
+"weight": 0.0048
 },
 {
 "label": "Autres",
-"weight": 0.0339
+"weight": 0.0392
 }
 ],
 "title": "Xtrackers · positions du fonds"
@@ -3704,102 +3900,98 @@
 "countries": [
 {
 "label": "France",
-"weight": 0.2685
+"weight": 0.2713
 },
 {
 "label": "Allemagne",
-"weight": 0.256
+"weight": 0.2524
 },
 {
 "label": "Pays-Bas",
-"weight": 0.1546
+"weight": 0.1517
 },
 {
 "label": "Espagne",
-"weight": 0.111
+"weight": 0.1104
 },
 {
 "label": "Italie",
-"weight": 0.0898
+"weight": 0.0914
 },
 {
 "label": "Finlande",
-"weight": 0.0326
+"weight": 0.0321
 },
 {
 "label": "Belgique",
-"weight": 0.0271
+"weight": 0.0268
 },
 {
 "label": "Irlande",
-"weight": 0.0181
+"weight": 0.0199
 },
 {
 "label": "Autriche",
-"weight": 0.0107
-},
-{
-"label": "Chine",
-"weight": 0.0069
+"weight": 0.0106
 },
 {
 "label": "Luxembourg",
-"weight": 0.0064
+"weight": 0.0065
+},
+{
+"label": "Chine",
+"weight": 0.0057
 },
 {
 "label": "Portugal",
-"weight": 0.0056
+"weight": 0.0057
 },
 {
 "label": "Royaume-Uni",
-"weight": 0.0041
+"weight": 0.0042
 },
 {
 "label": "Singapour",
-"weight": 0.0036
+"weight": 0.0039
 },
 {
 "label": "Suisse",
 "weight": 0.0028
 },
 {
-"label": "Corée du Sud",
-"weight": 0.0008
-},
-{
 "label": "Autres",
-"weight": 0.0013
+"weight": 0.0044
 }
 ],
-"date": "2026-11-06",
+"date": "2026-12-01",
 "sectors": [
 {
 "label": "Finance",
-"weight": 0.2645
+"weight": 0.2655
 },
 {
 "label": "Industrie",
-"weight": 0.187
+"weight": 0.1895
 },
 {
 "label": "Technologies de l’information",
-"weight": 0.1444
+"weight": 0.1355
 },
 {
 "label": "Consommation discrétionnaire",
-"weight": 0.08
+"weight": 0.0765
 },
 {
 "label": "Santé",
-"weight": 0.0671
+"weight": 0.0701
 },
 {
 "label": "Services aux collectivités",
-"weight": 0.0666
+"weight": 0.0676
 },
 {
 "label": "Consommation de base",
-"weight": 0.0484
+"weight": 0.0487
 },
 {
 "label": "Énergie",
@@ -3811,15 +4003,15 @@
 },
 {
 "label": "Matériaux",
-"weight": 0.0295
+"weight": 0.0296
 },
 {
 "label": "Immobilier",
-"weight": 0.0055
+"weight": 0.0048
 },
 {
 "label": "Autres",
-"weight": 0.0339
+"weight": 0.0392
 }
 ],
 "title": "Xtrackers · positions du fonds"
@@ -3895,6 +4087,190 @@
 }
 ],
 "title": "Amundi Nasdaq-100 Daily (-1x) Inverse UCITS ETF Acc"
+},
+"LU1598689153": {
+"countries": [
+{
+"label": "Allemagne",
+"weight": 0.2261
+},
+{
+"label": "France",
+"weight": 0.2163
+},
+{
+"label": "Italie",
+"weight": 0.1538
+},
+{
+"label": "Pays-Bas",
+"weight": 0.0962
+},
+{
+"label": "Espagne",
+"weight": 0.0919
+},
+{
+"label": "Belgique",
+"weight": 0.0853
+},
+{
+"label": "Finlande",
+"weight": 0.0615
+},
+{
+"label": "Autriche",
+"weight": 0.0464
+},
+{
+"label": "Irlande",
+"weight": 0.0126
+},
+{
+"label": "Portugal",
+"weight": 0.0098
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Industrie",
+"weight": 0.2799
+},
+{
+"label": "Finance",
+"weight": 0.1302
+},
+{
+"label": "Immobilier",
+"weight": 0.1029
+},
+{
+"label": "Consommation discrétionnaire",
+"weight": 0.0987
+},
+{
+"label": "Technologies de l’information",
+"weight": 0.0977
+},
+{
+"label": "Énergie",
+"weight": 0.071
+},
+{
+"label": "Matériaux",
+"weight": 0.0686
+},
+{
+"label": "Santé",
+"weight": 0.0554
+},
+{
+"label": "Services de communication",
+"weight": 0.0538
+},
+{
+"label": "Consommation de base",
+"weight": 0.0217
+},
+{
+"label": "Services aux collectivités",
+"weight": 0.0201
+}
+],
+"title": "Amundi MSCI EMU Small Cap ESG Broad Transition UCITS ETF Dist"
+},
+"LU1598690169": {
+"countries": [
+{
+"label": "France",
+"weight": 0.2785
+},
+{
+"label": "Allemagne",
+"weight": 0.2507
+},
+{
+"label": "Espagne",
+"weight": 0.1495
+},
+{
+"label": "Italie",
+"weight": 0.1334
+},
+{
+"label": "Pays-Bas",
+"weight": 0.0907
+},
+{
+"label": "Finlande",
+"weight": 0.0436
+},
+{
+"label": "Belgique",
+"weight": 0.0174
+},
+{
+"label": "Irlande",
+"weight": 0.0168
+},
+{
+"label": "Autriche",
+"weight": 0.013
+},
+{
+"label": "Portugal",
+"weight": 0.0064
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Finance",
+"weight": 0.4374
+},
+{
+"label": "Services aux collectivités",
+"weight": 0.1153
+},
+{
+"label": "Industrie",
+"weight": 0.0918
+},
+{
+"label": "Énergie",
+"weight": 0.0697
+},
+{
+"label": "Santé",
+"weight": 0.0649
+},
+{
+"label": "Consommation de base",
+"weight": 0.0622
+},
+{
+"label": "Consommation discrétionnaire",
+"weight": 0.0528
+},
+{
+"label": "Matériaux",
+"weight": 0.0506
+},
+{
+"label": "Services de communication",
+"weight": 0.0229
+},
+{
+"label": "Technologies de l’information",
+"weight": 0.0222
+},
+{
+"label": "Immobilier",
+"weight": 0.0102
+}
+],
+"title": "Amundi MSCI EMU Value Factor UCITS ETF Dist"
 },
 "LU1646360971": {
 "countries": [
@@ -5476,6 +5852,126 @@
 ],
 "title": "Amundi Core Nasdaq-100 Swap UCITS ETF Acc"
 },
+"LU1834983550": {
+"countries": [
+{
+"label": "Royaume-Uni",
+"weight": 0.6776
+},
+{
+"label": "Suède",
+"weight": 0.1102
+},
+{
+"label": "France",
+"weight": 0.0751
+},
+{
+"label": "Pologne",
+"weight": 0.0383
+},
+{
+"label": "Finlande",
+"weight": 0.0377
+},
+{
+"label": "Norvège",
+"weight": 0.0268
+},
+{
+"label": "Autriche",
+"weight": 0.0149
+},
+{
+"label": "Espagne",
+"weight": 0.0099
+},
+{
+"label": "Allemagne",
+"weight": 0.0096
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Matériaux",
+"weight": 0.9734
+},
+{
+"label": "Industrie",
+"weight": 0.0266
+}
+],
+"title": "Amundi STOXX Europe 600 Basic Resources UCITS ETF Acc"
+},
+"LU1834983634": {
+"countries": [
+{
+"label": "Royaume-Uni",
+"weight": 0.3862
+},
+{
+"label": "France",
+"weight": 0.2275
+},
+{
+"label": "Allemagne",
+"weight": 0.1496
+},
+{
+"label": "Suisse",
+"weight": 0.0625
+},
+{
+"label": "Suède",
+"weight": 0.0571
+},
+{
+"label": "Pays-Bas",
+"weight": 0.026
+},
+{
+"label": "Norvège",
+"weight": 0.0239
+},
+{
+"label": "Pologne",
+"weight": 0.0198
+},
+{
+"label": "Finlande",
+"weight": 0.0195
+},
+{
+"label": "Belgique",
+"weight": 0.0151
+},
+{
+"label": "Autriche",
+"weight": 0.0077
+},
+{
+"label": "Espagne",
+"weight": 0.0051
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Matériaux",
+"weight": 0.9456
+},
+{
+"label": "Industrie",
+"weight": 0.0352
+},
+{
+"label": "Consommation de base",
+"weight": 0.0192
+}
+],
+"title": "Amundi STOXX Europe 600 Basic Materials UCITS ETF Acc"
+},
 "LU1834985845": {
 "countries": [
 {
@@ -5548,6 +6044,270 @@
 ],
 "title": "Amundi STOXX Europe 600 Consumer Staples UCITS ETF Acc"
 },
+"LU1834986900": {
+"countries": [
+{
+"label": "Suisse",
+"weight": 0.4294
+},
+{
+"label": "Royaume-Uni",
+"weight": 0.2152
+},
+{
+"label": "Danemark",
+"weight": 0.1039
+},
+{
+"label": "France",
+"weight": 0.097
+},
+{
+"label": "Allemagne",
+"weight": 0.0711
+},
+{
+"label": "Belgique",
+"weight": 0.0504
+},
+{
+"label": "Suède",
+"weight": 0.0113
+},
+{
+"label": "Pays-Bas",
+"weight": 0.0108
+},
+{
+"label": "Finlande",
+"weight": 0.006
+},
+{
+"label": "Autres",
+"weight": 0.0047
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Santé",
+"weight": 0.9878
+},
+{
+"label": "Matériaux",
+"weight": 0.0122
+}
+],
+"title": "Amundi STOXX Europe 600 Healthcare UCITS ETF Acc"
+},
+"LU1834987890": {
+"countries": [
+{
+"label": "France",
+"weight": 0.2513
+},
+{
+"label": "Allemagne",
+"weight": 0.1697
+},
+{
+"label": "Royaume-Uni",
+"weight": 0.1631
+},
+{
+"label": "Suisse",
+"weight": 0.1363
+},
+{
+"label": "Suède",
+"weight": 0.1159
+},
+{
+"label": "Espagne",
+"weight": 0.0299
+},
+{
+"label": "Italie",
+"weight": 0.0283
+},
+{
+"label": "Finlande",
+"weight": 0.0278
+},
+{
+"label": "Danemark",
+"weight": 0.0275
+},
+{
+"label": "Pays-Bas",
+"weight": 0.0261
+},
+{
+"label": "Norvège",
+"weight": 0.0102
+},
+{
+"label": "Irlande",
+"weight": 0.0063
+},
+{
+"label": "Autres",
+"weight": 0.0078
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Industrie",
+"weight": 0.9198
+},
+{
+"label": "Matériaux",
+"weight": 0.0462
+},
+{
+"label": "Finance",
+"weight": 0.0178
+},
+{
+"label": "Technologies de l’information",
+"weight": 0.0081
+},
+{
+"label": "Énergie",
+"weight": 0.0058
+},
+{
+"label": "Services aux collectivités",
+"weight": 0.0022
+}
+],
+"title": "Amundi STOXX Europe 600 Industrials UCITS ETF Acc"
+},
+"LU1834987973": {
+"countries": [
+{
+"label": "Allemagne",
+"weight": 0.3253
+},
+{
+"label": "Suisse",
+"weight": 0.245
+},
+{
+"label": "Royaume-Uni",
+"weight": 0.1245
+},
+{
+"label": "France",
+"weight": 0.1
+},
+{
+"label": "Italie",
+"weight": 0.0714
+},
+{
+"label": "Pays-Bas",
+"weight": 0.0499
+},
+{
+"label": "Finlande",
+"weight": 0.0291
+},
+{
+"label": "Norvège",
+"weight": 0.0158
+},
+{
+"label": "Belgique",
+"weight": 0.0143
+},
+{
+"label": "Pologne",
+"weight": 0.0118
+},
+{
+"label": "Danemark",
+"weight": 0.0082
+},
+{
+"label": "Autres",
+"weight": 0.0046
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Finance",
+"weight": 1.0
+}
+],
+"title": "Amundi STOXX Europe 600 Insurance UCITS ETF Acc"
+},
+"LU1834988518": {
+"countries": [
+{
+"label": "Pays-Bas",
+"weight": 0.4028
+},
+{
+"label": "Allemagne",
+"weight": 0.2715
+},
+{
+"label": "Royaume-Uni",
+"weight": 0.1064
+},
+{
+"label": "France",
+"weight": 0.0554
+},
+{
+"label": "Italie",
+"weight": 0.0448
+},
+{
+"label": "Suède",
+"weight": 0.0407
+},
+{
+"label": "Espagne",
+"weight": 0.0378
+},
+{
+"label": "Suisse",
+"weight": 0.0241
+},
+{
+"label": "Norvège",
+"weight": 0.0082
+},
+{
+"label": "Autres",
+"weight": 0.0084
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Technologies de l’information",
+"weight": 0.8228
+},
+{
+"label": "Consommation discrétionnaire",
+"weight": 0.0829
+},
+{
+"label": "Industrie",
+"weight": 0.0772
+},
+{
+"label": "Services de communication",
+"weight": 0.0171
+}
+],
+"title": "Amundi STOXX Europe 600 Technology UCITS ETF Acc"
+},
 "LU1834988609": {
 "countries": [
 {
@@ -5608,6 +6368,150 @@
 ],
 "title": "Amundi STOXX Europe 600 Telecommunications UCITS ETF Acc"
 },
+"LU1834988781": {
+"countries": [
+{
+"label": "France",
+"weight": 0.3279
+},
+{
+"label": "Royaume-Uni",
+"weight": 0.1968
+},
+{
+"label": "Allemagne",
+"weight": 0.1401
+},
+{
+"label": "Suisse",
+"weight": 0.1048
+},
+{
+"label": "Italie",
+"weight": 0.0748
+},
+{
+"label": "Espagne",
+"weight": 0.0643
+},
+{
+"label": "Pologne",
+"weight": 0.0258
+},
+{
+"label": "Irlande",
+"weight": 0.0188
+},
+{
+"label": "Pays-Bas",
+"weight": 0.0173
+},
+{
+"label": "Suède",
+"weight": 0.0144
+},
+{
+"label": "Danemark",
+"weight": 0.0081
+},
+{
+"label": "Autres",
+"weight": 0.0068
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Consommation discrétionnaire",
+"weight": 0.774
+},
+{
+"label": "Consommation de base",
+"weight": 0.1028
+},
+{
+"label": "Services de communication",
+"weight": 0.0691
+},
+{
+"label": "Industrie",
+"weight": 0.049
+},
+{
+"label": "Services aux collectivités",
+"weight": 0.0028
+},
+{
+"label": "Énergie",
+"weight": 0.0023
+}
+],
+"title": "Amundi STOXX Europe 600 Consumer Discretionary UCITS ETF Acc"
+},
+"LU1834988864": {
+"countries": [
+{
+"label": "Espagne",
+"weight": 0.2673
+},
+{
+"label": "Royaume-Uni",
+"weight": 0.2445
+},
+{
+"label": "Italie",
+"weight": 0.1534
+},
+{
+"label": "Allemagne",
+"weight": 0.131
+},
+{
+"label": "France",
+"weight": 0.1067
+},
+{
+"label": "Portugal",
+"weight": 0.0287
+},
+{
+"label": "Grèce",
+"weight": 0.0183
+},
+{
+"label": "Finlande",
+"weight": 0.0158
+},
+{
+"label": "Danemark",
+"weight": 0.0129
+},
+{
+"label": "Belgique",
+"weight": 0.0101
+},
+{
+"label": "Autriche",
+"weight": 0.0072
+},
+{
+"label": "Autres",
+"weight": 0.0041
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Services aux collectivités",
+"weight": 0.9925
+},
+{
+"label": "Industrie",
+"weight": 0.0075
+}
+],
+"title": "Amundi STOXX Europe 600 Utilities UCITS ETF Acc"
+},
 "LU1900066033": {
 "countries": [
 {
@@ -5652,102 +6556,98 @@
 "countries": [
 {
 "label": "France",
-"weight": 0.2685
+"weight": 0.2713
 },
 {
 "label": "Allemagne",
-"weight": 0.256
+"weight": 0.2524
 },
 {
 "label": "Pays-Bas",
-"weight": 0.1546
+"weight": 0.1517
 },
 {
 "label": "Espagne",
-"weight": 0.111
+"weight": 0.1104
 },
 {
 "label": "Italie",
-"weight": 0.0898
+"weight": 0.0914
 },
 {
 "label": "Finlande",
-"weight": 0.0326
+"weight": 0.0321
 },
 {
 "label": "Belgique",
-"weight": 0.0271
+"weight": 0.0268
 },
 {
 "label": "Irlande",
-"weight": 0.0181
+"weight": 0.0199
 },
 {
 "label": "Autriche",
-"weight": 0.0107
-},
-{
-"label": "Chine",
-"weight": 0.0069
+"weight": 0.0106
 },
 {
 "label": "Luxembourg",
-"weight": 0.0064
+"weight": 0.0065
+},
+{
+"label": "Chine",
+"weight": 0.0057
 },
 {
 "label": "Portugal",
-"weight": 0.0056
+"weight": 0.0057
 },
 {
 "label": "Royaume-Uni",
-"weight": 0.0041
+"weight": 0.0042
 },
 {
 "label": "Singapour",
-"weight": 0.0036
+"weight": 0.0039
 },
 {
 "label": "Suisse",
 "weight": 0.0028
 },
 {
-"label": "Corée du Sud",
-"weight": 0.0008
-},
-{
 "label": "Autres",
-"weight": 0.0013
+"weight": 0.0044
 }
 ],
-"date": "2026-11-06",
+"date": "2026-12-01",
 "sectors": [
 {
 "label": "Finance",
-"weight": 0.2645
+"weight": 0.2655
 },
 {
 "label": "Industrie",
-"weight": 0.187
+"weight": 0.1895
 },
 {
 "label": "Technologies de l’information",
-"weight": 0.1444
+"weight": 0.1355
 },
 {
 "label": "Consommation discrétionnaire",
-"weight": 0.08
+"weight": 0.0765
 },
 {
 "label": "Santé",
-"weight": 0.0671
+"weight": 0.0701
 },
 {
 "label": "Services aux collectivités",
-"weight": 0.0666
+"weight": 0.0676
 },
 {
 "label": "Consommation de base",
-"weight": 0.0484
+"weight": 0.0487
 },
 {
 "label": "Énergie",
@@ -5759,15 +6659,15 @@
 },
 {
 "label": "Matériaux",
-"weight": 0.0295
+"weight": 0.0296
 },
 {
 "label": "Immobilier",
-"weight": 0.0055
+"weight": 0.0048
 },
 {
 "label": "Autres",
-"weight": 0.0339
+"weight": 0.0392
 }
 ],
 "title": "Xtrackers · positions du fonds"
@@ -5864,6 +6764,126 @@
 ],
 "title": "Amundi Prime Eurozone UCITS ETF"
 },
+"LU2082996385": {
+"countries": [
+{
+"label": "Royaume-Uni",
+"weight": 0.6776
+},
+{
+"label": "Suède",
+"weight": 0.1102
+},
+{
+"label": "France",
+"weight": 0.0751
+},
+{
+"label": "Pologne",
+"weight": 0.0383
+},
+{
+"label": "Finlande",
+"weight": 0.0377
+},
+{
+"label": "Norvège",
+"weight": 0.0268
+},
+{
+"label": "Autriche",
+"weight": 0.0149
+},
+{
+"label": "Espagne",
+"weight": 0.0099
+},
+{
+"label": "Allemagne",
+"weight": 0.0096
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Matériaux",
+"weight": 0.9734
+},
+{
+"label": "Industrie",
+"weight": 0.0266
+}
+],
+"title": "Amundi STOXX Europe 600 Basic Resources UCITS ETF Dist"
+},
+"LU2082996542": {
+"countries": [
+{
+"label": "Royaume-Uni",
+"weight": 0.3862
+},
+{
+"label": "France",
+"weight": 0.2275
+},
+{
+"label": "Allemagne",
+"weight": 0.1496
+},
+{
+"label": "Suisse",
+"weight": 0.0625
+},
+{
+"label": "Suède",
+"weight": 0.0571
+},
+{
+"label": "Pays-Bas",
+"weight": 0.026
+},
+{
+"label": "Norvège",
+"weight": 0.0239
+},
+{
+"label": "Pologne",
+"weight": 0.0198
+},
+{
+"label": "Finlande",
+"weight": 0.0195
+},
+{
+"label": "Belgique",
+"weight": 0.0151
+},
+{
+"label": "Autriche",
+"weight": 0.0077
+},
+{
+"label": "Espagne",
+"weight": 0.0051
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Matériaux",
+"weight": 0.9456
+},
+{
+"label": "Industrie",
+"weight": 0.0352
+},
+{
+"label": "Consommation de base",
+"weight": 0.0192
+}
+],
+"title": "Amundi STOXX Europe 600 Basic Materials UCITS ETF Dist"
+},
 "LU2082997359": {
 "countries": [
 {
@@ -5936,6 +6956,62 @@
 ],
 "title": "Amundi STOXX Europe 600 Consumer Staples UCITS ETF Dist"
 },
+"LU2082997516": {
+"countries": [
+{
+"label": "Suisse",
+"weight": 0.4294
+},
+{
+"label": "Royaume-Uni",
+"weight": 0.2152
+},
+{
+"label": "Danemark",
+"weight": 0.1039
+},
+{
+"label": "France",
+"weight": 0.097
+},
+{
+"label": "Allemagne",
+"weight": 0.0711
+},
+{
+"label": "Belgique",
+"weight": 0.0504
+},
+{
+"label": "Suède",
+"weight": 0.0113
+},
+{
+"label": "Pays-Bas",
+"weight": 0.0108
+},
+{
+"label": "Finlande",
+"weight": 0.006
+},
+{
+"label": "Autres",
+"weight": 0.0047
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Santé",
+"weight": 0.9878
+},
+{
+"label": "Matériaux",
+"weight": 0.0122
+}
+],
+"title": "Amundi STOXX Europe 600 Healthcare UCITS ETF Dist"
+},
 "LU2082997946": {
 "countries": [
 {
@@ -5996,6 +7072,70 @@
 ],
 "title": "Amundi STOXX Europe 600 Insurance UCITS ETF Dist"
 },
+"LU2082998837": {
+"countries": [
+{
+"label": "Pays-Bas",
+"weight": 0.4028
+},
+{
+"label": "Allemagne",
+"weight": 0.2715
+},
+{
+"label": "Royaume-Uni",
+"weight": 0.1064
+},
+{
+"label": "France",
+"weight": 0.0554
+},
+{
+"label": "Italie",
+"weight": 0.0448
+},
+{
+"label": "Suède",
+"weight": 0.0407
+},
+{
+"label": "Espagne",
+"weight": 0.0378
+},
+{
+"label": "Suisse",
+"weight": 0.0241
+},
+{
+"label": "Norvège",
+"weight": 0.0082
+},
+{
+"label": "Autres",
+"weight": 0.0084
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Technologies de l’information",
+"weight": 0.8228
+},
+{
+"label": "Consommation discrétionnaire",
+"weight": 0.0829
+},
+{
+"label": "Industrie",
+"weight": 0.0772
+},
+{
+"label": "Services de communication",
+"weight": 0.0171
+}
+],
+"title": "Amundi STOXX Europe 600 Technology UCITS ETF Dist"
+},
 "LU2082999058": {
 "countries": [
 {
@@ -6055,6 +7195,70 @@
 }
 ],
 "title": "Amundi STOXX Europe 600 Telecommunications UCITS ETF Dist"
+},
+"LU2082999215": {
+"countries": [
+{
+"label": "Espagne",
+"weight": 0.2673
+},
+{
+"label": "Royaume-Uni",
+"weight": 0.2445
+},
+{
+"label": "Italie",
+"weight": 0.1534
+},
+{
+"label": "Allemagne",
+"weight": 0.131
+},
+{
+"label": "France",
+"weight": 0.1067
+},
+{
+"label": "Portugal",
+"weight": 0.0287
+},
+{
+"label": "Grèce",
+"weight": 0.0183
+},
+{
+"label": "Finlande",
+"weight": 0.0158
+},
+{
+"label": "Danemark",
+"weight": 0.0129
+},
+{
+"label": "Belgique",
+"weight": 0.0101
+},
+{
+"label": "Autriche",
+"weight": 0.0072
+},
+{
+"label": "Autres",
+"weight": 0.0041
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Services aux collectivités",
+"weight": 0.9925
+},
+{
+"label": "Industrie",
+"weight": 0.0075
+}
+],
+"title": "Amundi STOXX Europe 600 Utilities UCITS ETF Dist"
 },
 "LU2089238112": {
 "countries": [
@@ -6396,6 +7600,50 @@
 ],
 "title": "Amundi PEA Dow Jones Industrial Average UCITS ETF Dist"
 },
+"LU2611731667": {
+"countries": [
+{
+"label": "Allemagne",
+"weight": 1.0
+}
+],
+"date": "2026-10-31",
+"sectors": [
+{
+"label": "Industrie",
+"weight": 0.2554
+},
+{
+"label": "Consommation discrétionnaire",
+"weight": 0.1673
+},
+{
+"label": "Technologies de l’information",
+"weight": 0.1558
+},
+{
+"label": "Matériaux",
+"weight": 0.1252
+},
+{
+"label": "Finance",
+"weight": 0.0983
+},
+{
+"label": "Services de communication",
+"weight": 0.0784
+},
+{
+"label": "Santé",
+"weight": 0.0625
+},
+{
+"label": "Immobilier",
+"weight": 0.0572
+}
+],
+"title": "Amundi MDAX ESG UCITS ETF Dist"
+},
 "LU2655993207": {
 "countries": [
 {
@@ -6501,5 +7749,5 @@
 "title": "Amundi MSCI World Swap UCITS ETF EUR Dist"
 }
 },
-"updatedAt": "2026-11-10T07:51:03Z"
+"updatedAt": "2026-12-03T09:14:53Z"
 }

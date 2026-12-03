@@ -79,7 +79,7 @@ export function OverviewScreen() {
           <AreaComparisonChart points={shown} />
         </section>
 
-        <section aria-labelledby="t201-fees" className="card dspan-5">
+        <section aria-labelledby="t201-fees" className="card dspan-5 dstart">
           <h2 id="t201-fees">{t('Frais')}</h2>
           <dl className="dl">
             <dt>{t('Frais payés')}</dt><dd>{eur(summary.feesPaid)}</dd>

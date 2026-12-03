@@ -63,7 +63,7 @@ export function SimulatorScreen() {
           <RangeField label={t("Taux d'intérêt annuel")} value={Math.round(sim.annualRate * 1000) / 10} min={0} max={15} step={0.1} shown={pct(sim.annualRate, Math.round(sim.annualRate * 1000) % 10 ? 1 : 0)} lo={pct(0, 0)} hi={pct(0.15, 0)} onChange={(v) => set({ annualRate: v / 100 })} />
         </section>
 
-        <section aria-labelledby="t401-dca" className="card g8 dspan-7">
+        <section aria-labelledby="t401-dca" className="card g8 dspan-7 dstart">
           <h2 id="t401-dca" style={{ marginBottom: 'var(--space-4)' }}>{t('Phases de versement (DCA)')}</h2>
           <ul>
             {phases.map((p, i) => (

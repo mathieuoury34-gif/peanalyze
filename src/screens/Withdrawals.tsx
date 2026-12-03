@@ -132,7 +132,7 @@ function SimTab() {
   const ok = mc && hasFixed;
   return (
     <>
-      <section aria-labelledby="t406-ph" className="card g8 dspan-5 dstart">
+      <section aria-labelledby="t406-ph" className="card g8 dspan-5 dstart dsticky">
         <div className="between"><h2 id="t406-ph">{t('Phases de retrait')}</h2><InfoTip><span>{t('Capital de départ {c}, versements, horizon et rendement : voir l’onglet Épargne.', { c: eur(sim.initialCapital, 0) })}</span></InfoTip></div>
         {phases.length === 0 && <p className="t-caption c-neutral">{t('Aucun retrait pour l’instant : ajoutez une phase pour voir la courbe.')}</p>}
         <ul>
@@ -186,7 +186,9 @@ function SimTab() {
       )}
       {phases.length > 0 && (
         <>
-          <section aria-label={t('Résultats')} className="stack-8 dspan-7 dstart">
+          {/* colonne de droite : résultats, courbe et scénarios empilés — pas de trou sous les résultats quand la carte des phases est haute */}
+          <div className="dspan-7 dstart stack-16">
+          <section aria-label={t('Résultats')} className="stack-8">
             <div className="hero" style={{ gap: 'var(--space-4)' }} data-component="Card.hero">
               {depletedYear !== null ? (
                 <>
@@ -219,7 +221,7 @@ function SimTab() {
             </div>
           </section>
 
-          <section aria-labelledby="t406-chart" className="card dspan-8 dstart">
+          <section aria-labelledby="t406-chart" className="card">
             <h2 id="t406-chart">{t('Évolution du capital')}</h2>
             <WithdrawChart points={points} band={band} startYear={res.startYear} depletedYear={depletedYear} label={t('Capital simulé sur {n} ans avec retraits : {v} à l’horizon, {w} retirés au total', { n: ys, v: eur(last.value, 0), w: eur(last.withdrawn, 0) })} />
             <div className="legend">
@@ -238,7 +240,7 @@ function SimTab() {
             )}
           </section>
 
-          <section aria-labelledby="t406-mcs" className="card g12 dspan-4 dstart">
+          <section aria-labelledby="t406-mcs" className="card g12">
             <div className="between"><h2 id="t406-mcs">{t('Scénarios aléatoires')}</h2><InfoTip>
               {mc && kinds.includes('lump') && mc.successRate < 1 && <span>{t('Une somme unique est due à une date précise (prélèvements sociaux compris si activés) : si le marché a été mauvais avant cette date, le capital ne la couvre pas en entier, ce qui compte comme un échec. Retarder la date, baisser la somme ou continuer les versements améliore ce taux.')}</span>}
               <span>{t('Chaque scénario tire des rendements mensuels au hasard autour de votre rendement annuel (médiane) avec la volatilité choisie ; 15 % correspond à peu près à un ETF actions mondial. Les rendements sont supposés indépendants d’un mois à l’autre : les vraies crises durent plus longtemps. Les résultats sont les mêmes à chaque affichage.')}</span>
@@ -253,6 +255,7 @@ function SimTab() {
               </p>
             )}
           </section>
+          </div>
 
           <button type="button" className="btn btn-secondary block dspan-12" aria-expanded={table} onClick={() => setTable(!table)}>{t('Tableau année par année')}<Icon name={table ? 'up' : 'down'} size={20} /></button>
           {table && (
@@ -338,7 +341,7 @@ function CalcTab() {
   }
   return (
     <>
-      <section aria-labelledby="t406-calc" className="card g16 dspan-5 dstart">
+      <section aria-labelledby="t406-calc" className="card g16 dspan-5 dstart dsticky">
         <h2 id="t406-calc">{t('Que cherchez-vous ?')}</h2>
         <div role="group" aria-label={t('Variable à calculer')} className="chips g6">
           {UNKNOWNS.map(([k, l]) => <button key={k} type="button" className="chip" aria-pressed={unk === k} onClick={() => setUnk(k)}>{t(l)}</button>)}
